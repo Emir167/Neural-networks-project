@@ -1,4 +1,4 @@
-# Predikcija cena električne energije korišćenjem LSTM i BiLSTM
+# Predikcija cena električne energije korišćenjem LSTM i BLSTM
 
 Autor: Emir Saračević 2021/0056
 
